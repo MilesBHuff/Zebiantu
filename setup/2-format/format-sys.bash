@@ -62,8 +62,8 @@ zpool create -f \
     -O sync=standard \
     -O logbias=throughput \
     \
-    -O normalization="$ENV_ZPOOL_NORMALIZATION" \
-    -O casesensitivity="$ENV_ZPOOL_CASESENSITIVITY" \
+    -O normalization="none" \
+    -O casesensitivity="sensitive" \
     \
     -O atime="$ENV_ZPOOL_ATIME" \
     \
