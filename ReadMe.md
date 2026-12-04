@@ -6,7 +6,7 @@ Of particular note are the following features:
 * bootstrapping is handled by ZFSBootMenu
 * true self-signed SecureBoot (no Microsoft keys, no shim)
 * optional TPM auto-unlock
-* hibernation support
+* experimental hibernation support
 * tiered in-memory swap compression
 * a mirrored ESP
 * holistic tuning
